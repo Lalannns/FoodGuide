@@ -1,0 +1,6 @@
+framework module Pods_FoodGuide_FoodGuideUITests {
+  umbrella header "Pods-FoodGuide-FoodGuideUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

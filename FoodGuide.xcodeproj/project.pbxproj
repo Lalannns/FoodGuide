@@ -1,0 +1,727 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		44E97B0716FFB48BAB5839C7 /* Pods_FoodGuide_FoodGuideUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5E59EFD1115F08A66EB5B123 /* Pods_FoodGuide_FoodGuideUITests.framework */; };
+		C88B52005FE94C40FB7B1874 /* Pods_FoodGuide.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 40E08601C02442598353F347 /* Pods_FoodGuide.framework */; };
+		F0529659757163AA51283D66 /* Pods_FoodGuideTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BD4B713542952D841DE49E07 /* Pods_FoodGuideTests.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2CE06AA12E6DB33200A8F824 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2CE06A822E6DB33000A8F824 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2CE06A892E6DB33000A8F824;
+			remoteInfo = FoodGuide;
+		};
+		2CE06AAB2E6DB33200A8F824 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2CE06A822E6DB33000A8F824 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2CE06A892E6DB33000A8F824;
+			remoteInfo = FoodGuide;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0E4F3E0F4CFCEB8EF301AD05 /* Pods-FoodGuide.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FoodGuide.release.xcconfig"; path = "Target Support Files/Pods-FoodGuide/Pods-FoodGuide.release.xcconfig"; sourceTree = "<group>"; };
+		2CE06A8A2E6DB33000A8F824 /* FoodGuide.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FoodGuide.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CE06AA02E6DB33200A8F824 /* FoodGuideTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FoodGuideTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CE06AAA2E6DB33200A8F824 /* FoodGuideUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FoodGuideUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		407E3B81067430F903E357CE /* Pods-FoodGuideTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FoodGuideTests.release.xcconfig"; path = "Target Support Files/Pods-FoodGuideTests/Pods-FoodGuideTests.release.xcconfig"; sourceTree = "<group>"; };
+		40E08601C02442598353F347 /* Pods_FoodGuide.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FoodGuide.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		41FFFC7F4392A6D3E49E3A89 /* Pods-FoodGuide-FoodGuideUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FoodGuide-FoodGuideUITests.release.xcconfig"; path = "Target Support Files/Pods-FoodGuide-FoodGuideUITests/Pods-FoodGuide-FoodGuideUITests.release.xcconfig"; sourceTree = "<group>"; };
+		5E59EFD1115F08A66EB5B123 /* Pods_FoodGuide_FoodGuideUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FoodGuide_FoodGuideUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		922FDF4A7FE605FC1A085612 /* Pods-FoodGuide-FoodGuideUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FoodGuide-FoodGuideUITests.debug.xcconfig"; path = "Target Support Files/Pods-FoodGuide-FoodGuideUITests/Pods-FoodGuide-FoodGuideUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		ACE1D69D25583F4EAE13C806 /* Pods-FoodGuide.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FoodGuide.debug.xcconfig"; path = "Target Support Files/Pods-FoodGuide/Pods-FoodGuide.debug.xcconfig"; sourceTree = "<group>"; };
+		BD4B713542952D841DE49E07 /* Pods_FoodGuideTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FoodGuideTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D3C4189184FF0D65721761D3 /* Pods-FoodGuideTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FoodGuideTests.debug.xcconfig"; path = "Target Support Files/Pods-FoodGuideTests/Pods-FoodGuideTests.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		2CE06AB22E6DB33200A8F824 /* Exceptions for "FoodGuide" folder in "FoodGuide" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 2CE06A892E6DB33000A8F824 /* FoodGuide */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2CE06A8C2E6DB33000A8F824 /* FoodGuide */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				2CE06AB22E6DB33200A8F824 /* Exceptions for "FoodGuide" folder in "FoodGuide" target */,
+			);
+			path = FoodGuide;
+			sourceTree = "<group>";
+		};
+		2CE06AA32E6DB33200A8F824 /* FoodGuideTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FoodGuideTests;
+			sourceTree = "<group>";
+		};
+		2CE06AAD2E6DB33200A8F824 /* FoodGuideUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = FoodGuideUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2CE06A872E6DB33000A8F824 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C88B52005FE94C40FB7B1874 /* Pods_FoodGuide.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CE06A9D2E6DB33200A8F824 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0529659757163AA51283D66 /* Pods_FoodGuideTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CE06AA72E6DB33200A8F824 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				44E97B0716FFB48BAB5839C7 /* Pods_FoodGuide_FoodGuideUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		2CE06A812E6DB33000A8F824 = {
+			isa = PBXGroup;
+			children = (
+				2CE06A8C2E6DB33000A8F824 /* FoodGuide */,
+				2CE06AA32E6DB33200A8F824 /* FoodGuideTests */,
+				2CE06AAD2E6DB33200A8F824 /* FoodGuideUITests */,
+				2CE06A8B2E6DB33000A8F824 /* Products */,
+				5771B9AC1450FAFB6A02E7DD /* Pods */,
+				65B25177D36111B275ED7BF8 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		2CE06A8B2E6DB33000A8F824 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2CE06A8A2E6DB33000A8F824 /* FoodGuide.app */,
+				2CE06AA02E6DB33200A8F824 /* FoodGuideTests.xctest */,
+				2CE06AAA2E6DB33200A8F824 /* FoodGuideUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5771B9AC1450FAFB6A02E7DD /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				ACE1D69D25583F4EAE13C806 /* Pods-FoodGuide.debug.xcconfig */,
+				0E4F3E0F4CFCEB8EF301AD05 /* Pods-FoodGuide.release.xcconfig */,
+				922FDF4A7FE605FC1A085612 /* Pods-FoodGuide-FoodGuideUITests.debug.xcconfig */,
+				41FFFC7F4392A6D3E49E3A89 /* Pods-FoodGuide-FoodGuideUITests.release.xcconfig */,
+				D3C4189184FF0D65721761D3 /* Pods-FoodGuideTests.debug.xcconfig */,
+				407E3B81067430F903E357CE /* Pods-FoodGuideTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		65B25177D36111B275ED7BF8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				40E08601C02442598353F347 /* Pods_FoodGuide.framework */,
+				5E59EFD1115F08A66EB5B123 /* Pods_FoodGuide_FoodGuideUITests.framework */,
+				BD4B713542952D841DE49E07 /* Pods_FoodGuideTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2CE06A892E6DB33000A8F824 /* FoodGuide */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2CE06AB32E6DB33200A8F824 /* Build configuration list for PBXNativeTarget "FoodGuide" */;
+			buildPhases = (
+				17ECF53CC3E21A67D7928D48 /* [CP] Check Pods Manifest.lock */,
+				2CE06A862E6DB33000A8F824 /* Sources */,
+				2CE06A872E6DB33000A8F824 /* Frameworks */,
+				2CE06A882E6DB33000A8F824 /* Resources */,
+				383EEF1AD1904D8E37FBEA1F /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2CE06A8C2E6DB33000A8F824 /* FoodGuide */,
+			);
+			name = FoodGuide;
+			productName = FoodGuide;
+			productReference = 2CE06A8A2E6DB33000A8F824 /* FoodGuide.app */;
+			productType = "com.apple.product-type.application";
+		};
+		2CE06A9F2E6DB33200A8F824 /* FoodGuideTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2CE06AB82E6DB33200A8F824 /* Build configuration list for PBXNativeTarget "FoodGuideTests" */;
+			buildPhases = (
+				2E897CDD4DDE1C97B7EF4303 /* [CP] Check Pods Manifest.lock */,
+				2CE06A9C2E6DB33200A8F824 /* Sources */,
+				2CE06A9D2E6DB33200A8F824 /* Frameworks */,
+				2CE06A9E2E6DB33200A8F824 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2CE06AA22E6DB33200A8F824 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2CE06AA32E6DB33200A8F824 /* FoodGuideTests */,
+			);
+			name = FoodGuideTests;
+			productName = FoodGuideTests;
+			productReference = 2CE06AA02E6DB33200A8F824 /* FoodGuideTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		2CE06AA92E6DB33200A8F824 /* FoodGuideUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2CE06ABB2E6DB33200A8F824 /* Build configuration list for PBXNativeTarget "FoodGuideUITests" */;
+			buildPhases = (
+				81873545A0F58CC8F90598C8 /* [CP] Check Pods Manifest.lock */,
+				2CE06AA62E6DB33200A8F824 /* Sources */,
+				2CE06AA72E6DB33200A8F824 /* Frameworks */,
+				2CE06AA82E6DB33200A8F824 /* Resources */,
+				94BCBDE13EB9DCFDA685D556 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2CE06AAC2E6DB33200A8F824 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				2CE06AAD2E6DB33200A8F824 /* FoodGuideUITests */,
+			);
+			name = FoodGuideUITests;
+			productName = FoodGuideUITests;
+			productReference = 2CE06AAA2E6DB33200A8F824 /* FoodGuideUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2CE06A822E6DB33000A8F824 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					2CE06A892E6DB33000A8F824 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+					2CE06A9F2E6DB33200A8F824 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 2CE06A892E6DB33000A8F824;
+					};
+					2CE06AA92E6DB33200A8F824 = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 2CE06A892E6DB33000A8F824;
+					};
+				};
+			};
+			buildConfigurationList = 2CE06A852E6DB33000A8F824 /* Build configuration list for PBXProject "FoodGuide" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2CE06A812E6DB33000A8F824;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2CE06A8B2E6DB33000A8F824 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2CE06A892E6DB33000A8F824 /* FoodGuide */,
+				2CE06A9F2E6DB33200A8F824 /* FoodGuideTests */,
+				2CE06AA92E6DB33200A8F824 /* FoodGuideUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2CE06A882E6DB33000A8F824 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CE06A9E2E6DB33200A8F824 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CE06AA82E6DB33200A8F824 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		17ECF53CC3E21A67D7928D48 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FoodGuide-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		2E897CDD4DDE1C97B7EF4303 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FoodGuideTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		383EEF1AD1904D8E37FBEA1F /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FoodGuide/Pods-FoodGuide-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FoodGuide/Pods-FoodGuide-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FoodGuide/Pods-FoodGuide-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		81873545A0F58CC8F90598C8 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FoodGuide-FoodGuideUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		94BCBDE13EB9DCFDA685D556 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FoodGuide-FoodGuideUITests/Pods-FoodGuide-FoodGuideUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-FoodGuide-FoodGuideUITests/Pods-FoodGuide-FoodGuideUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-FoodGuide-FoodGuideUITests/Pods-FoodGuide-FoodGuideUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2CE06A862E6DB33000A8F824 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CE06A9C2E6DB33200A8F824 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2CE06AA62E6DB33200A8F824 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2CE06AA22E6DB33200A8F824 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2CE06A892E6DB33000A8F824 /* FoodGuide */;
+			targetProxy = 2CE06AA12E6DB33200A8F824 /* PBXContainerItemProxy */;
+		};
+		2CE06AAC2E6DB33200A8F824 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2CE06A892E6DB33000A8F824 /* FoodGuide */;
+			targetProxy = 2CE06AAB2E6DB33200A8F824 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		2CE06AB42E6DB33200A8F824 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = ACE1D69D25583F4EAE13C806 /* Pods-FoodGuide.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FoodGuide/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.mobydev.FoodGuide;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		2CE06AB52E6DB33200A8F824 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0E4F3E0F4CFCEB8EF301AD05 /* Pods-FoodGuide.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FoodGuide/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.mobydev.FoodGuide;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		2CE06AB62E6DB33200A8F824 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		2CE06AB72E6DB33200A8F824 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		2CE06AB92E6DB33200A8F824 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D3C4189184FF0D65721761D3 /* Pods-FoodGuideTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.mobydev.FoodGuideTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FoodGuide.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FoodGuide";
+			};
+			name = Debug;
+		};
+		2CE06ABA2E6DB33200A8F824 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 407E3B81067430F903E357CE /* Pods-FoodGuideTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.mobydev.FoodGuideTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FoodGuide.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FoodGuide";
+			};
+			name = Release;
+		};
+		2CE06ABC2E6DB33200A8F824 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 922FDF4A7FE605FC1A085612 /* Pods-FoodGuide-FoodGuideUITests.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.mobydev.FoodGuideUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FoodGuide;
+			};
+			name = Debug;
+		};
+		2CE06ABD2E6DB33200A8F824 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 41FFFC7F4392A6D3E49E3A89 /* Pods-FoodGuide-FoodGuideUITests.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = kz.mobydev.FoodGuideUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = FoodGuide;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2CE06A852E6DB33000A8F824 /* Build configuration list for PBXProject "FoodGuide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CE06AB62E6DB33200A8F824 /* Debug */,
+				2CE06AB72E6DB33200A8F824 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2CE06AB32E6DB33200A8F824 /* Build configuration list for PBXNativeTarget "FoodGuide" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CE06AB42E6DB33200A8F824 /* Debug */,
+				2CE06AB52E6DB33200A8F824 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2CE06AB82E6DB33200A8F824 /* Build configuration list for PBXNativeTarget "FoodGuideTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CE06AB92E6DB33200A8F824 /* Debug */,
+				2CE06ABA2E6DB33200A8F824 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2CE06ABB2E6DB33200A8F824 /* Build configuration list for PBXNativeTarget "FoodGuideUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CE06ABC2E6DB33200A8F824 /* Debug */,
+				2CE06ABD2E6DB33200A8F824 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2CE06A822E6DB33000A8F824 /* Project object */;
+}
